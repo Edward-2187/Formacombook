@@ -1,0 +1,537 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+header {
+    background: linear-gradient(90deg,
+        #17C964,   /* verde */
+        #22A699,   /* turquesa */
+        #357ABD,   /* azul */
+        #5A4FCF    /* violeta */
+    );
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+
+
+
+nav a {
+    color: white;
+    margin-right: 10px;
+    text-decoration: none;
+}
+
+main {
+    padding: 20px;
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.foto img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+
+
+.main-footer {
+    background: linear-gradient(90deg,
+        #17C964,   /* verde */
+        #22A699,   /* turquesa */
+        #357ABD,   /* azul */
+        #5A4FCF    /* violeta */
+    );
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+
+/* ===== LOGIN CARD ===== */
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+
+    /* subir un poco la card */
+    align-items: flex-start;
+    padding-top: 120px;
+
+    background: #f4f4f4;
+}
+
+.login-card {
+    width: 340px;
+    height: 340px; /* CUADRADA */
+    padding: 30px;
+
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.login-card h2 {
+    margin-bottom: 20px;
+    color: #2e7d32;
+}
+
+.login-card input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+
+    border: 1px solid #a5d6a7;
+    border-radius: 4px;
+}
+
+.login-card input:focus {
+    outline: none;
+    border-color: #2e7d32;
+}
+
+.login-card button {
+    width: 100%;
+    padding: 10px;
+
+    background: #2e7d32;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.login-card button:hover {
+    background: #1b5e20;
+}
+
+.registro-link {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.registro-link a {
+    color: #2e7d32;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.registro-link a:hover {
+    text-decoration: underline;
+}
+
+
+.registro-card {
+    height: auto;
+    min-height: 520px;
+}
+
+
+
+
+/* ===== GALERIA TIPO INSTAGRAM ===== */
+/* ===== GALERIA ===== */
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+/* ===== CARD ===== */
+.card {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    overflow: hidden;
+    max-width: 260px;
+    margin: auto;
+}
+
+/* ===== IMAGEN ===== */
+.card-img {
+    width: 100%;
+    height: 200px;            /* altura controlada */
+    overflow: hidden;
+}
+
+.card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;        /* evita imagen gigante */
+    display: block;
+}
+
+/* ===== ACCIONES ===== */
+.card-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+}
+
+.like-btn {
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.likes {
+    font-size: 13px;
+    color: #333;
+}
+
+/* ===== INFO ===== */
+.card-info {
+    padding: 0 12px 12px;
+    font-size: 13px;
+}
+
+.card-info strong {
+    display: block;
+    margin-bottom: 4px;
+}
+
+.comentario-demo {
+    margin: 0;
+    color: #555;
+}
+
+.ver-comentarios {
+    font-size: 12px;
+    color: #888;
+}
+
+
+
+
+.btn-eliminar {
+    display: inline-block;
+    margin-top: 8px;
+    color: red;
+    cursor: pointer;
+    z-index: 10;
+    position: relative;
+}
+
+.card {
+    overflow: visible;
+}
+
+
+
+
+
+
+
+.card-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 8px;
+}
+
+.btn-like, .btn-dislike {
+    padding: 6px 10px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    color: #fff;
+}
+
+.btn-like {
+    background: #22c55e;
+}
+
+.btn-dislike {
+    background: #ef4444;
+}
+
+.btn-like.disabled,
+.btn-dislike.disabled {
+    background: #ccc;
+    cursor: not-allowed;
+}
+
+.likes {
+    font-size: 14px;
+    color: #555;
+}
+
+.comentarios form {
+    display: flex;
+    gap: 6px;
+    margin-top: 8px;
+}
+
+.comentarios input {
+    flex: 1;
+    padding: 6px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.comentarios button {
+    padding: 6px 10px;
+    border: none;
+    background: #3b82f6;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+
+
+
+
+
+.usuario-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.foto-perfil {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.nombre-usuario {
+    font-weight: bold;
+}
+
+
+
+
+
+
+
+
+/* Contenedor centrado */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Botón Atrás */
+.btn-atras {
+    display: inline-block;
+    margin-bottom: 15px;
+    padding: 8px 15px;
+    background: #ccc;
+    color: #000;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.2s;
+}
+.btn-atras:hover {
+    background: #bbb;
+}
+
+/* Formulario subir foto */
+.form-subir {
+    margin-bottom: 20px;
+}
+.form-subir input[type="file"] {
+    margin-right: 10px;
+}
+.form-subir button {
+    padding: 6px 12px;
+    border: none;
+    background: #4CAF50;
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.form-subir button:hover {
+    background: #45a049;
+}
+
+/* Galería */
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+/* Card cuadrada */
+.card {
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Imagen cuadrada */
+.card-img {
+    width: 100%;
+    aspect-ratio: 1/1; /* Mantiene cuadrado */
+    overflow: hidden;
+}
+.card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Acciones */
+.acciones {
+    padding: 10px;
+    text-align: center;
+}
+.btn-eliminar {
+    display: inline-block;
+    padding: 6px 12px;
+    background: #f44336;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.2s;
+}
+.btn-eliminar:hover {
+    background: #d32f2f;
+}
+
+
+
+/* Contenedor centrado */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Galería con Grid centrado */
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+    justify-items: center; /* Centra las cards dentro del grid */
+}
+
+/* Cards cuadradas */
+.card {
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 250px;
+}
+
+/* Imagen cuadrada */
+.card-img {
+    width: 100%;
+    aspect-ratio: 1/1; /* Mantiene cuadrado */
+    overflow: hidden;
+}
+.card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Acciones */
+.card-actions {
+    padding: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btn-like, .btn-dislike {
+    text-decoration: none;
+    padding: 5px 8px;
+    border-radius: 4px;
+    color: #fff;
+    font-weight: bold;
+}
+.btn-like { background: #4CAF50; }
+.btn-dislike { background: #f44336; }
+
+.btn-like:hover { background: #45a049; }
+.btn-dislike:hover { background: #d32f2f; }
+
+/* Comentarios */
+.lista-comentarios {
+    padding: 5px 10px;
+    text-align: left;
+    max-height: 120px;
+    overflow-y: auto;
+    font-size: 0.9rem;
+}
+
+/* Formulario de comentario */
+.form-comentario {
+    display: flex;
+    gap: 5px;
+    padding: 5px 10px;
+}
+.form-comentario input[type="text"] {
+    flex: 1;
+    padding: 5px;
+}
+.form-comentario button {
+    padding: 5px 10px;
+    background: #2196F3;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 4px;
+}
+.form-comentario button:hover {
+    background: #1976D2;
+}
+
+
+body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background:url(../foto/imagen.webp)no-repeat center center fixed;
+            background-size: cover;
+            opacity: 0.3;
+            /* Ajusta la transparencia aquí (0.0 a 1.0) */
+            z-index: -1;
+        }
+
+
+
+
+
+.user-menu {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.user-menu img.foto-perfil {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+
